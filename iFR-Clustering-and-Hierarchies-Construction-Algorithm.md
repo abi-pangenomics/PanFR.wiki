@@ -7,15 +7,17 @@ This algorithm takes an input of iFRs and their corresponding leaf de Bruijn nod
 
 Now let’s observe each in detail
 
-1. Input  
-	Input to the algorithm is a list of iFRs with their corresponding leaf de Bruijn nodes. We define the following terminology:
+**1. Input**  
+	
+Input to the algorithm is a list of iFRs with their corresponding leaf de Bruijn nodes. We define the following terminology:
 F – number of iFRs in the input
 fi – the ith FR
 deg(fi) – number of leaf De Bruijn Nodes corresponding to the ith FR.
 L – 
 V – Number of unique de Bruijn Nodes
 
-2. Initialize the Disjoint Set  
+**2. Initialize the Disjoint Set**  
+
 In this step, we first initialize the Union-Find Data structure with F. The id[] and size[] arrays are initialized iteratively, making this step O(F)
 Id[i] = i, size[i] = 1 
 
@@ -31,7 +33,8 @@ Note – In the (best) case where all iFRs have disjoint leaf sets, complexity =
 
 
 
-3. Cluster the hierarchies  
+**3. Cluster the hierarchies**  
+
 Up till step 2, we have the hierarchies as array based trees, with each set member having a reference to its parent, ultimately up to the root of the set which has a reference to itself. Now we cluster these together and insert them into tree sets, one per hierarchy. We make the iFRs comparable using number of leafs such that:
 fi > fj if and only if deg(fi) > deg(fj),
 fi = fj if and only if deg(fi) = deg(fj) … ∀i,j
@@ -39,7 +42,8 @@ fi = fj if and only if deg(fi) = deg(fj) … ∀i,j
 In the worst case, all iFRs belong to the same hierarchy, and thus:
 Time complexity = O(F log(F))  
 
-4. Construct the Compressed Hierarchies  
+**4. Construct the Compressed Hierarchies**  
+
 Now we actually construct the hierarchies. We iterate over all the unique tree sets, and construct a hierarchy per set. The higher the number of leaves represented by the iFR, the higher it is in the hierarchy. 
 Thus, we iteratively remove the last element from the tree set, and insert it into the hierarchy.  
 
