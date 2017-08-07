@@ -4,6 +4,8 @@ We propose the novel tool PanFR, which accomplishes an interactive visualization
 # Tool Structure and Utilities
 The tool is split into two applications, the serverlet and browser GUI, allowing for collaborative pan-genome exploration, along with rich interactive visual queries for data analysis.
 
+![](https://drive.google.com/open?id=0B4aQpETPQMIxOWhHNUNHMUxXV1E)
+
 The utilities of the tool can be broadly split into one of three categories
 1)	iFR Clustering and Hierarchies Construction Algorithm
 2)	Visualization Construction and Dynamic State-Update Handler
