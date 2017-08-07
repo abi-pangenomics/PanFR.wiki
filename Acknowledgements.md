@@ -1,4 +1,3 @@
-# Acknowledgements:
 Special thanks to
 
 	Dr. Brendan Mumey
