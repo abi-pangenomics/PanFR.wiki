@@ -26,9 +26,9 @@ Number of unions = L
 (Set) Universe size = F
 
 We know that for a universe of size n, and m union-find operations using quick union with union-by-rank and path compression,
-Time complexity = O(n + m) … where alpha is the inverse of Ackermann’s function.
+Time complexity = O(n + mα(n+m)) … where alpha is the inverse of Ackermann’s function.
 
-Thus, complexity of this operation = O(F + L)   O(L) 
+Thus, complexity of this operation = O(F + Lα(F+L)) ≅ O(L) 
 Note – In the (best) case where all iFRs have disjoint leaf sets, complexity = O(L)
 
 
