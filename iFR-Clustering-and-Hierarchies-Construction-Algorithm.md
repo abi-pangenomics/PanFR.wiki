@@ -25,11 +25,11 @@ Next for every unique leaf de Bruijn Node, union all the iFRs having the leaf in
 Number of unions = L
 (Set) Universe size = F
 
-We know that for a universe of size n, and m union-find operations using quick union with union-by-rank and path compression,
+We know that for a universe of size n, and m union-find operations using quick union with union-by-rank and path compression,  
 Time complexity = O(n + mα(n+m)) … where alpha is the inverse of Ackermann’s function.
 
-Thus, complexity of this operation = O(F + Lα(F+L)) ≅ O(L) 
-Note – In the (best) case where all iFRs have disjoint leaf sets, complexity = O(L)
+Thus, complexity of this operation = O(F + Lα(F+L)) ≅ O(L)   
+_Note – In the (best) case where all iFRs have disjoint leaf sets, complexity = O(L)_
 
 
 
@@ -53,8 +53,8 @@ Now let’s examine the actual hierarchy insertion. Initially, the hierarchy sta
 	Case b: No Overlap
 		The node becomes a new direct child of the root
 
-Note A – no partial overlap can exist, either an iFR’s de Bruijn Graph leaves may completely encompass those of another or the sets must be completely disjoint otherwise, due to the original binary tree structure.  
-Note B – current implementation validates the data by checking that Note A is always true. However, this can be avoided by proceeding if even a partial overlap/non-overlap is found.  
+**Note A** – no partial overlap can exist, either an iFR’s de Bruijn Graph leaves may completely encompass those of another or the sets must be completely disjoint otherwise, due to the original binary tree structure.  
+**Note B** – current implementation validates the data by checking that Note A is always true. However, this can be avoided by proceeding if even a partial overlap/non-overlap is found.  
 
 Time complexity = O((F^2)*max(deg(fi))). A tighter bound may possibly be found.  
 
