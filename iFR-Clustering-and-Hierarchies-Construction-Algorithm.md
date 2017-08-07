@@ -18,8 +18,8 @@ V – Number of unique de Bruijn Nodes
 
 **2. Initialize the Disjoint Set**  
 
-In this step, we first initialize the Union-Find Data structure with F. The id[] and size[] arrays are initialized iteratively, making this step O(F)
-Id[i] = i, size[i] = 1 
+In this step, we first initialize the Union-Find Data structure with F. The id[] and size[] arrays are initialized iteratively, making this step O(F)  
+Id[i] = i, size[i] = 1 ∀i … all sets are of size=1,and root is the element itself
 
 Next for every unique leaf de Bruijn Node, union all the iFRs having the leaf in its leaf set. Consider every iFR-leaf relationship with an arrow. Number of arrows = L. Now reverse all those arrows, and we account for the reverse mapping of leaf-iFR. Thus
 Number of unions = L
