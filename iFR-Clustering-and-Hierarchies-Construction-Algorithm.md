@@ -7,7 +7,7 @@ This algorithm takes an input of iFRs and their corresponding leaf de Bruijn nod
 
 Now let’s observe each in detail
 
-1. Input
+1. Input  
 	Input to the algorithm is a list of iFRs with their corresponding leaf de Bruijn nodes. We define the following terminology:
 F – number of iFRs in the input
 fi – the ith FR
@@ -15,7 +15,7 @@ deg(fi) – number of leaf De Bruijn Nodes corresponding to the ith FR.
 L – 
 V – Number of unique de Bruijn Nodes
 
-2. Initialize the Disjoint Set
+2. Initialize the Disjoint Set  
 In this step, we first initialize the Union-Find Data structure with F. The id[] and size[] arrays are initialized iteratively, making this step O(F)
 Id[i] = i, size[i] = 1 
 
