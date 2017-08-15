@@ -58,4 +58,7 @@ Now let’s examine the actual hierarchy insertion. Initially, the hierarchy sta
 
 Time complexity = O((F^2)*max(deg(fi))). A tighter bound may possibly be found.  
 
-Thus the overall time worst case complexity of construction turns out to be O((F^2)*max(deg(fi))), which seems to be a slightly extreme upper bound, and thus this bound comes with the possibility of being tightened.
+Thus the overall time worst case complexity of construction turns out to be  
+> O((F^2)*max(deg(fi)) + F + Lα(F+L))
+
+which seems to be a slightly extreme upper bound, and thus this bound comes with the possibility of being tightened.
